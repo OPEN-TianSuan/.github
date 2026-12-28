@@ -18,11 +18,11 @@ An open-source community for space computing, dedicated to sharing technologies 
 
 ## 🌍 Why OPEN TianSuan?
 
-Space computing brings together aerospace, communications, and computer science. As satellite constellations expand and computing moves into orbit, software must span spacecraft platforms, onboard execution, communication networks, and mission applications. These challenges cross disciplines and organizations. **Shared implementations, data, and experimental knowledge help researchers reproduce results and build on one another's work.**
+Space computing brings together aerospace, communications, and computer science. As characterized in our [ASE 2026 study](https://doi.org/10.1145/3832783.3834343), Characterizing the Landscape of Open-Source Satellite Software, a growing ecosystem of open-source satellite software is emerging. However, bringing open-source software from ground-based development to real-world in-orbit validation remains a major challenge.
 
-Our [ASE 2026 study](https://doi.org/10.1145/3832783.3834343) surveys the open-source satellite software landscape and demonstrates the value of reusable software and open collaboration. Initiatives such as the [Tiansuan Constellation](http://www.tiansuan.org.cn/) also help extend opportunities for research involving real spacecraft.
+Leveraging the [Tiansuan Constellation](http://www.tiansuan.org.cn/), we have taken a pioneering step toward addressing this challenge. A representative milestone is RROS, China's first open-source operating system validated in orbit, marking a significant breakthrough in bringing open-source system software into space.
 
-Yet the ecosystem remains fragmented: software and documentation are scattered, shared datasets and benchmarks are limited, and reproducing published experiments can be difficult. **OPEN TianSuan brings these resources together so that more people can discover, reuse, evaluate, and contribute to space computing.**
+**OPEN TianSuan aims to extend this breakthrough from individual projects to an open and collaborative ecosystem.** By bringing together software, data, engineering tools, and experimental knowledge, we empower developers, researchers, and industry partners to collaboratively develop, validate, and advance space computing technologies.
 
 ---
 
