@@ -18,7 +18,7 @@ An open-source community for space computing, dedicated to sharing technologies 
 
 ## 🌍 Why OPEN TianSuan?
 
-Space computing brings together aerospace, communications, and computer science. As characterized in our [ASE 2026 study](https://doi.org/10.1145/3832783.3834343), Characterizing the Landscape of Open-Source Satellite Software, a growing ecosystem of open-source satellite software is emerging. However, bringing open-source software from ground-based development to real-world in-orbit validation remains a major challenge.
+Space computing brings together aerospace, communications, and computer science. As characterized in our [ASE 2026 study](https://doi.org/10.1145/3832783.3834343), *Characterizing the Landscape of Open-Source Satellite Software*, a growing ecosystem of open-source satellite software is emerging. However, bringing open-source software from ground-based development to real-world in-orbit validation remains a major challenge.
 
 Leveraging the [Tiansuan Constellation](http://www.tiansuan.org.cn/), we have taken a pioneering step toward addressing this challenge. A representative milestone is RROS, China's first open-source operating system validated in orbit, marking a significant breakthrough in bringing open-source system software into space.
 
